@@ -4,7 +4,7 @@
     "league": "BL1",
     "home": "HSV",
     "away": "Bayern",
-    "status": "FINISHED",
+    "status": "TIMED",
     "utcDate": "2026-11-28T14:30:00Z",
     "score": "0-0"
   },
@@ -13,54 +13,54 @@
     "league": "PL",
     "home": "Man United",
     "away": "Brentford",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2026-11-28T15:00:00Z",
-    "score": null
+    "score": "0-4"
   },
   {
     "id": 560653,
     "league": "PL",
     "home": "Ipswich Town",
     "away": "Aston Villa",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2026-11-28T17:30:00Z",
-    "score": null
+    "score": "2-2"
   },
   {
     "id": 564759,
     "league": "PD",
     "home": "Elche",
     "away": "Atleti",
-    "status": "IN_PLAY",
+    "status": "FINISHED",
     "utcDate": "2026-11-28T17:30:00Z",
-    "score": "0-2"
+    "score": "2-3"
   },
   {
     "id": 558518,
     "league": "SA",
     "home": "Inter",
     "away": "Genoa",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2026-11-28T19:45:00Z",
-    "score": null
+    "score": "4-0"
   },
   {
     "id": 559614,
     "league": "FL1",
     "home": "PSG",
     "away": "Lorient",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2026-11-28T19:45:00Z",
-    "score": null
+    "score": "2-0"
   },
   {
     "id": 564762,
     "league": "PD",
     "home": "Real Madrid",
     "away": "Alavés",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2026-11-28T20:00:00Z",
-    "score": null
+    "score": "1-2"
   },
   {
     "id": 560656,
