@@ -4,9 +4,9 @@
     "league": "BL1",
     "home": "HSV",
     "away": "Bayern",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2026-11-28T14:30:00Z",
-    "score": null
+    "score": "0-0"
   },
   {
     "id": 560655,
@@ -31,9 +31,9 @@
     "league": "PD",
     "home": "Elche",
     "away": "Atleti",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "utcDate": "2026-11-28T17:30:00Z",
-    "score": null
+    "score": "0-2"
   },
   {
     "id": 558518,
