@@ -4,7 +4,7 @@
     "league": "PL",
     "home": "Everton",
     "away": "Liverpool",
-    "status": "IN_PLAY",
+    "status": "TIMED",
     "utcDate": "2026-11-29T12:00:00Z",
     "score": "1-1"
   },
@@ -13,9 +13,9 @@
     "league": "PD",
     "home": "Deportivo",
     "away": "Barça",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2026-11-29T15:15:00Z",
-    "score": null
+    "score": "1-5"
   },
   {
     "id": 560654,
@@ -40,9 +40,9 @@
     "league": "SA",
     "home": "Como 1907",
     "away": "Juventus",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "utcDate": "2026-11-29T19:45:00Z",
-    "score": null
+    "score": "1-0"
   },
   {
     "id": 558510,
