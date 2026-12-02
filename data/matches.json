@@ -70,5 +70,23 @@
     "status": "TIMED",
     "utcDate": "2026-12-02T20:30:00Z",
     "score": null
+  },
+  {
+    "id": 565882,
+    "league": "BL1",
+    "home": "Bayern",
+    "away": "SC Paderborn",
+    "status": "TIMED",
+    "utcDate": "2026-12-04T19:30:00Z",
+    "score": null
+  },
+  {
+    "id": 559609,
+    "league": "FL1",
+    "home": "Toulouse",
+    "away": "PSG",
+    "status": "TIMED",
+    "utcDate": "2026-12-04T19:45:00Z",
+    "score": null
   }
 ]
