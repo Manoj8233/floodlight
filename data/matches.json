@@ -13,7 +13,7 @@
     "league": "PD",
     "home": "Athletic",
     "away": "Real Madrid",
-    "status": "IN_PLAY",
+    "status": "TIMED",
     "utcDate": "2026-12-06T15:15:00Z",
     "score": "1-1"
   },
@@ -22,9 +22,9 @@
     "league": "PL",
     "home": "Tottenham",
     "away": "Arsenal",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2026-12-06T16:30:00Z",
-    "score": null
+    "score": "1-1"
   },
   {
     "id": 558500,
