@@ -1,59 +1,5 @@
 [
   {
-    "id": 560676,
-    "league": "PL",
-    "home": "Chelsea",
-    "away": "Liverpool",
-    "status": "FINISHED",
-    "utcDate": "2026-12-05T12:30:00Z",
-    "score": "3-0"
-  },
-  {
-    "id": 560679,
-    "league": "PL",
-    "home": "Aston Villa",
-    "away": "Crystal Palace",
-    "status": "FINISHED",
-    "utcDate": "2026-12-05T15:00:00Z",
-    "score": "3-3"
-  },
-  {
-    "id": 560673,
-    "league": "PL",
-    "home": "Man United",
-    "away": "Coventry City",
-    "status": "IN_PLAY",
-    "utcDate": "2026-12-05T16:35:00Z",
-    "score": "3-1"
-  },
-  {
-    "id": 558501,
-    "league": "SA",
-    "home": "Frosinone",
-    "away": "Inter",
-    "status": "IN_PLAY",
-    "utcDate": "2026-12-05T17:00:00Z",
-    "score": "4-1"
-  },
-  {
-    "id": 560677,
-    "league": "PL",
-    "home": "Brentford",
-    "away": "Man City",
-    "status": "TIMED",
-    "utcDate": "2026-12-05T20:00:00Z",
-    "score": null
-  },
-  {
-    "id": 564773,
-    "league": "PD",
-    "home": "Barça",
-    "away": "Celta",
-    "status": "TIMED",
-    "utcDate": "2026-12-05T20:00:00Z",
-    "score": null
-  },
-  {
     "id": 565876,
     "league": "BL1",
     "home": "Schalke",
