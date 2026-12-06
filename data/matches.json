@@ -4,18 +4,18 @@
     "league": "BL1",
     "home": "Schalke",
     "away": "Dortmund",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2026-12-06T14:30:00Z",
-    "score": null
+    "score": "0-1"
   },
   {
     "id": 564775,
     "league": "PD",
     "home": "Athletic",
     "away": "Real Madrid",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "utcDate": "2026-12-06T15:15:00Z",
-    "score": null
+    "score": "1-1"
   },
   {
     "id": 560672,
