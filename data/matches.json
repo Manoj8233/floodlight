@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "id": 565887,
+    "league": "BL1",
+    "home": "Dortmund",
+    "away": "Augsburg",
+    "status": "TIMED",
+    "utcDate": "2026-12-12T14:30:00Z",
+    "score": null
+  },
+  {
+    "id": 560690,
+    "league": "PL",
+    "home": "Liverpool",
+    "away": "Leeds United",
+    "status": "TIMED",
+    "utcDate": "2026-12-12T15:00:00Z",
+    "score": null
+  },
+  {
+    "id": 559596,
+    "league": "FL1",
+    "home": "PSG",
+    "away": "Paris FC",
+    "status": "TIMED",
+    "utcDate": "2026-12-12T16:15:00Z",
+    "score": null
+  },
+  {
+    "id": 560689,
+    "league": "PL",
+    "home": "Man City",
+    "away": "Chelsea",
+    "status": "TIMED",
+    "utcDate": "2026-12-12T17:30:00Z",
+    "score": null
+  },
+  {
+    "id": 564779,
+    "league": "PD",
+    "home": "Málaga",
+    "away": "Barça",
+    "status": "TIMED",
+    "utcDate": "2026-12-12T17:30:00Z",
+    "score": null
+  }
+]
