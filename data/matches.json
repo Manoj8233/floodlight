@@ -115,5 +115,14 @@
     "status": "TIMED",
     "utcDate": "2026-12-13T20:00:00Z",
     "score": null
+  },
+  {
+    "id": 558496,
+    "league": "SA",
+    "home": "Juventus",
+    "away": "Monza",
+    "status": "TIMED",
+    "utcDate": "2026-12-14T19:45:00Z",
+    "score": null
   }
 ]
