@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": 565894,
+    "league": "BL1",
+    "home": "Bayern",
+    "away": "Bremen",
+    "status": "TIMED",
+    "utcDate": "2026-12-18T19:30:00Z",
+    "score": null
+  },
+  {
+    "id": 558486,
+    "league": "SA",
+    "home": "Lecce",
+    "away": "Inter",
+    "status": "TIMED",
+    "utcDate": "2026-12-18T19:45:00Z",
+    "score": null
+  }
+]
