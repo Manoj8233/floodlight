@@ -4,27 +4,27 @@
     "league": "PL",
     "home": "Man City",
     "away": "Hull City",
-    "status": "IN_PLAY",
+    "status": "FINISHED",
     "utcDate": "2026-12-19T15:00:00Z",
-    "score": "0-0"
+    "score": "2-1"
   },
   {
     "id": 558479,
     "league": "SA",
     "home": "Milan",
     "away": "Como 1907",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2026-12-19T17:00:00Z",
-    "score": null
+    "score": "1-1"
   },
   {
     "id": 560700,
     "league": "PL",
     "home": "Liverpool",
     "away": "Tottenham",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "utcDate": "2026-12-19T17:30:00Z",
-    "score": null
+    "score": "2-1"
   },
   {
     "id": 565898,
