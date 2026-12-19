@@ -22,7 +22,7 @@
     "league": "PL",
     "home": "Liverpool",
     "away": "Tottenham",
-    "status": "IN_PLAY",
+    "status": "FINISHED",
     "utcDate": "2026-12-19T17:30:00Z",
     "score": "2-1"
   },
@@ -31,27 +31,27 @@
     "league": "BL1",
     "home": "RB Leipzig",
     "away": "Dortmund",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2026-12-19T17:30:00Z",
-    "score": null
+    "score": "2-0"
   },
   {
     "id": 558481,
     "league": "SA",
     "home": "Roma",
     "away": "Juventus",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2026-12-19T19:45:00Z",
-    "score": null
+    "score": "0-3"
   },
   {
     "id": 564793,
     "league": "PD",
     "home": "Barça",
     "away": "Real Sociedad",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2026-12-19T20:00:00Z",
-    "score": null
+    "score": "3-0"
   },
   {
     "id": 564794,
