@@ -1,32 +1,5 @@
 [
   {
-    "id": 564794,
-    "league": "PD",
-    "home": "Celta",
-    "away": "Atleti",
-    "status": "FINISHED",
-    "utcDate": "2026-12-20T15:15:00Z",
-    "score": "0-2"
-  },
-  {
-    "id": 560699,
-    "league": "PL",
-    "home": "Arsenal",
-    "away": "Man United",
-    "status": "FINISHED",
-    "utcDate": "2026-12-20T16:30:00Z",
-    "score": "3-2"
-  },
-  {
-    "id": 564796,
-    "league": "PD",
-    "home": "Deportivo",
-    "away": "Real Madrid",
-    "status": "FINISHED",
-    "utcDate": "2026-12-20T20:00:00Z",
-    "score": "0-3"
-  },
-  {
     "id": 560701,
     "league": "PL",
     "home": "Chelsea",
