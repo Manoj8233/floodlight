@@ -4,7 +4,7 @@
     "league": "PL",
     "home": "Coventry City",
     "away": "Chelsea",
-    "status": "IN_PLAY",
+    "status": "FINISHED",
     "utcDate": "2026-12-27T14:00:00Z",
     "score": "1-3"
   },
@@ -13,18 +13,18 @@
     "league": "PL",
     "home": "Man United",
     "away": "Nottingham",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2026-12-27T16:30:00Z",
-    "score": null
+    "score": "2-0"
   },
   {
     "id": 560704,
     "league": "PL",
     "home": "Crystal Palace",
     "away": "Arsenal",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "utcDate": "2026-12-27T19:00:00Z",
-    "score": null
+    "score": "0-0"
   },
   {
     "id": 560720,
