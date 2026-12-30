@@ -4,35 +4,35 @@
     "league": "PL",
     "home": "Fulham",
     "away": "Arsenal",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2026-12-30T19:30:00Z",
-    "score": null
+    "score": "1-2"
   },
   {
     "id": 560717,
     "league": "PL",
     "home": "Man United",
     "away": "Sunderland",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2026-12-30T19:30:00Z",
-    "score": null
+    "score": "2-0"
   },
   {
     "id": 560714,
     "league": "PL",
     "home": "Aston Villa",
     "away": "Liverpool",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2026-12-30T20:15:00Z",
-    "score": null
+    "score": "2-5"
   },
   {
     "id": 560718,
     "league": "PL",
     "home": "Ipswich Town",
     "away": "Chelsea",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2026-12-30T20:15:00Z",
-    "score": null
+    "score": "0-4"
   }
 ]
