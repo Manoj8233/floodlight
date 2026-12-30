@@ -1,14 +1,5 @@
 [
   {
-    "id": 560720,
-    "league": "PL",
-    "home": "Everton",
-    "away": "Man City",
-    "status": "FINISHED",
-    "utcDate": "2026-12-29T20:15:00Z",
-    "score": "0-0"
-  },
-  {
     "id": 560712,
     "league": "PL",
     "home": "Fulham",
