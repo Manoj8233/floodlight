@@ -61,5 +61,59 @@
     "status": "TIMED",
     "utcDate": "2027-01-02T20:00:00Z",
     "score": null
+  },
+  {
+    "id": 558476,
+    "league": "SA",
+    "home": "Inter",
+    "away": "Sassuolo",
+    "status": "TIMED",
+    "utcDate": "2027-01-03T11:30:00Z",
+    "score": null
+  },
+  {
+    "id": 560728,
+    "league": "PL",
+    "home": "Chelsea",
+    "away": "Newcastle",
+    "status": "TIMED",
+    "utcDate": "2027-01-03T14:00:00Z",
+    "score": null
+  },
+  {
+    "id": 564798,
+    "league": "PD",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "status": "TIMED",
+    "utcDate": "2027-01-03T15:15:00Z",
+    "score": null
+  },
+  {
+    "id": 560731,
+    "league": "PL",
+    "home": "Man City",
+    "away": "Tottenham",
+    "status": "TIMED",
+    "utcDate": "2027-01-03T16:30:00Z",
+    "score": null
+  },
+  {
+    "id": 558477,
+    "league": "SA",
+    "home": "Bologna",
+    "away": "Juventus",
+    "status": "TIMED",
+    "utcDate": "2027-01-03T19:45:00Z",
+    "score": null
+  },
+  {
+    "id": 559585,
+    "league": "FL1",
+    "home": "RC Lens",
+    "away": "PSG",
+    "status": "TIMED",
+    "utcDate": "2027-01-03T19:45:00Z",
+    "score": null
   }
 ]
