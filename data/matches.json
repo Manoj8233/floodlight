@@ -4,36 +4,36 @@
     "league": "PL",
     "home": "Brighton Hove",
     "away": "Man United",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2027-01-02T12:30:00Z",
-    "score": null
+    "score": "4-2"
   },
   {
     "id": 564807,
     "league": "PD",
     "home": "Rayo Vallecano",
     "away": "Atleti",
-    "status": "TIMED",
+    "status": "FINISHED",
     "utcDate": "2027-01-02T13:00:00Z",
-    "score": null
+    "score": "1-2"
   },
   {
     "id": 560725,
     "league": "PL",
     "home": "Arsenal",
     "away": "Ipswich Town",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "utcDate": "2027-01-02T15:00:00Z",
-    "score": null
+    "score": "1-0"
   },
   {
     "id": 560727,
     "league": "PL",
     "home": "Liverpool",
     "away": "Coventry City",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "utcDate": "2027-01-02T15:00:00Z",
-    "score": null
+    "score": "1-1"
   },
   {
     "id": 560722,
